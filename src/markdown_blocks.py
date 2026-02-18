@@ -1,11 +1,11 @@
 
 
 from enum import Enum
-from htmlnode import ParentNode
-from node_delimiter import text_to_textnodes
-from textnode import text_node_to_html_node
-from textnode import TextNode, TextType
-from htmlnode import ParentNode, LeafNode
+from src.htmlnode import ParentNode
+from src.node_delimiter import text_to_textnodes
+from src.textnode import text_node_to_html_node
+from src.textnode import TextNode, TextType
+from src.htmlnode import ParentNode, LeafNode
 
 class BlockType(Enum):
     PARAGRAPH = "paragraph"
